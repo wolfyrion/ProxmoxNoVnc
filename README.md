@@ -1,6 +1,6 @@
 # 📋 Proxmox Read & Paste Clipboard Script
 
-This **Violentmonkey** userscript reads the current contents of your clipboard, pastes it , counts the characters, and gives you **enhanced visual feedback** – all in one smooth action.
+This **Tampermonkey / Violentmonkey** userscript reads the current contents of your clipboard, pastes it , counts the characters, and gives you **enhanced visual feedback** – all in one smooth action.
 
 ---
 
@@ -11,7 +11,9 @@ This **Violentmonkey** userscript reads the current contents of your clipboard, 
 - 🎨 Provides enhanced visual feedback (status/toasts)
 - 🧠 Remembers paste mode ON/OFF across sessions
 - ⚡ Only works in Proxmox environments (port 8006)
-- 🎛️ Toggle Paste Mode with ALT + P ( you have to be outside of the VM Window )
+- 🎛️ Toggle Paste Mode by clicking the indicator or with ALT + P ( you have to be outside of the VM Window )
+- ⛔ Press Esc to cancel a paste in progress
+- 🔄 Updates automatically from this repo
 
 ---
 
@@ -22,7 +24,7 @@ To install the script:
 1. Make sure you have **[Violentmonkey](https://violentmonkey.github.io/)** (or Tampermonkey) installed in your browser.
 2. Click the link below to install the script directly:
 
-👉 **[Install Script](https://github.com/wolfyrion/ProxmoxNoVnc/blob/main/proxmoxnovnc.user.js)**
+👉 **[Install Script](https://raw.githubusercontent.com/wolfyrion/ProxmoxNoVnc/main/proxmoxnovnc.user.js)**
 
 
 ---
