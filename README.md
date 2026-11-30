@@ -39,7 +39,7 @@ Perfect for anyone working with Proxmox , no character limits, a fast way to cop
 
 If you find this script helpful, consider buying me a coffee!
 
-[👉 Donate via PayPal](https://www.paypal.com/donate?business=kyrisk@gmail.com)
+[☕ Ko-fi](https://ko-fi.com/wolfyrion) · [👉 Donate via PayPal](https://www.paypal.com/donate?business=kyrisk@gmail.com)
 
 
 Your support helps keep useful little tools like this alive!
